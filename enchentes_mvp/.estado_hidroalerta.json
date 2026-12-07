@@ -1,0 +1,504 @@
+{
+  "version": 12,
+  "rivers": {
+    "quilombo": {
+      "scn": "Normal",
+      "sim_level": 1.42,
+      "sim_rate": 0.0,
+      "sim_fail": false,
+      "sim_receding": false,
+      "audit": [
+        {
+          "ts": "15:08:27",
+          "alert": "—",
+          "stage": "Gerado",
+          "detail": "Operador da Defesa Civil editou o texto da minuta (Normal) do Ribeirão Quilombo antes do envio."
+        },
+        {
+          "ts": "15:08:00",
+          "alert": "—",
+          "stage": "Monitorado",
+          "detail": "[Simulação] Ribeirão Quilombo em 1,42 m (Wokwi: OK). Nenhuma minuta de alerta gerada."
+        },
+        {
+          "ts": "14:38:20",
+          "alert": "ALR-0414",
+          "stage": "Gerado",
+          "detail": "[Painel de Simulação] Minuta de alerta (Emergência) gerada para Ribeirão Quilombo. Nível 4,38 m (+1,8 cm/min) • prob. 99% • falha de sensor isolada. Envio bloqueado: aguardando autorização da Defesa Civil."
+        },
+        {
+          "ts": "14:31:33",
+          "alert": "ALR-0412",
+          "stage": "Gerado",
+          "detail": "[Inicialização] Minuta de alerta (Alerta) gerada para Ribeirão Quilombo. Nível 3,62 m (+0,9 cm/min) • prob. 97%. Envio bloqueado: aguardando autorização da Defesa Civil."
+        }
+      ],
+      "queue": [
+        {
+          "id": "R-0412",
+          "hora": "14:21",
+          "local": "Av. Beira-Rio, 1180 • Vila Ponte Nova",
+          "pessoas": 3,
+          "urg": 4,
+          "vuln": [
+            "Acamado"
+          ],
+          "obs": "Idoso acamado, água chegando à calçada",
+          "origem": "Linha 199",
+          "seed": true
+        },
+        {
+          "id": "R-0415",
+          "hora": "14:26",
+          "local": "Rua Tupinambás, 64 • Parque Várzea",
+          "pessoas": 2,
+          "urg": 3,
+          "vuln": [
+            "Bebê"
+          ],
+          "obs": "Família com bebê de 4 meses",
+          "origem": "Linha 199",
+          "seed": true
+        },
+        {
+          "id": "R-0418",
+          "hora": "14:29",
+          "local": "Rua das Paineiras, 210 • Jd. Margarida",
+          "pessoas": 1,
+          "urg": 2,
+          "vuln": [
+            "Mobilidade reduzida"
+          ],
+          "obs": "Usa cadeira de rodas",
+          "origem": "Linha 199",
+          "seed": true
+        }
+      ],
+      "alert_id": null,
+      "authorized": false,
+      "held": false,
+      "show_routes": false,
+      "show_rescue": false,
+      "show_dc_details": false,
+      "rescue_ok": null,
+      "custom_drafts": {
+        "Normal": {
+          "kind": "normal",
+          "header": "DEFESA CIVIL • RIBEIRÃO QUILOMBO • NORMAL",
+          "color": "#10B981",
+          "title": "Sem risco de alagamento no Ribeirão Quilombo",
+          "why": "Nível do Ribeirão Quilombo em 1,42 m (estável/baixando), probabilidade de transbordo de 2% (Sem risco no horizonte).",
+          "dest": "Ginásio Municipal Jardim Esperança • 8 min a pé (4 min de carro)",
+          "tone": "normal",
+          "audio_text": "[OBSERVACAO] Jd. Margarida: Nível do Ribeirão Quilombo em 1,42 m (estável/baixando), probabilidade de transbordo de 2% (Sem risco no horizonte). O que fazer agora: 1. Mantenha a calma e desligue a energia elétrica se estiver em área segura. 2. Dirija-se para Ginásio Municipal Jardim Esperança (Av. Esperança, 500). 3. Siga pela rota recomendada: Rua das Paineiras → Rua Tupinambás (subida) → Av. Esperança.",
+          "audio_ssml": "<speak><prosody rate=\"90%\">[OBSERVACAO] Jd. Margarida: Nível do Ribeirão Quilombo em 1,42 m (estável/baixando), probabilidade de transbordo de 2% (Sem risco no horizonte). O que fazer agora: Passo 1: Mantenha a calma e desligue a energia elétrica se estiver em área segura. Passo 2: Dirija-se para Ginásio Municipal Jardim Esperança (Av. Esperança, 500). Passo 3: Siga pela rota recomendada: Rua das Paineiras → Rua Tupinambás (subida) → Av. Esperança.</prosody></speak>"
+        }
+      },
+      "wokwi_monitor": {
+        "historico": [
+          {
+            "tempo_min": 0,
+            "nivel_cm": 142.0
+          }
+        ],
+        "ultimo_estado_valido": "Normal",
+        "passo_simulacao": 1
+      },
+      "wokwi_output": {
+        "ponto_id": "PONTO_QUILOMBO_01",
+        "tempo_simulado_min": 0,
+        "estado_ponto": "Normal",
+        "nivel_atual_cm": 142.0,
+        "taxa_subida_cm_min": 0.0,
+        "diagnostico_sensor": "OK",
+        "leitura_valida": true,
+        "historico_recente": [
+          {
+            "tempo_min": 0,
+            "nivel_cm": 142.0
+          }
+        ]
+      }
+    },
+    "atibaia": {
+      "scn": "Atenção",
+      "sim_level": 3.22,
+      "sim_rate": 0.5,
+      "sim_fail": false,
+      "sim_receding": false,
+      "audit": [
+        {
+          "ts": "14:39:00",
+          "alert": "ALR-0413",
+          "stage": "Enviado",
+          "detail": "Alerta (Atenção) disparado via Notificação Push Oficial aos moradores da bacia do Rio Atibaia."
+        },
+        {
+          "ts": "14:39:00",
+          "alert": "ALR-0413",
+          "stage": "Autorizado",
+          "detail": "Operador da Defesa Civil revisou e autorizou o alerta (Atenção) do Rio Atibaia."
+        },
+        {
+          "ts": "14:31:33",
+          "alert": "ALR-0413",
+          "stage": "Gerado",
+          "detail": "[Inicialização] Minuta de alerta (Atenção) gerada para Rio Atibaia. Nível 3,22 m (+0,5 cm/min) • prob. 27%. Envio bloqueado: aguardando autorização da Defesa Civil."
+        }
+      ],
+      "queue": [
+        {
+          "id": "R-0412",
+          "hora": "14:21",
+          "local": "Av. Isabelita Vieira, 1180 • Joaquim Egídio",
+          "pessoas": 3,
+          "urg": 4,
+          "vuln": [
+            "Acamado"
+          ],
+          "obs": "Idoso acamado, água chegando à calçada",
+          "origem": "Linha 199",
+          "seed": true
+        },
+        {
+          "id": "R-0415",
+          "hora": "14:26",
+          "local": "Rua dos Expedicionários, 64 • Vila Santana",
+          "pessoas": 2,
+          "urg": 3,
+          "vuln": [
+            "Bebê"
+          ],
+          "obs": "Família com bebê de 4 meses",
+          "origem": "Linha 199",
+          "seed": true
+        },
+        {
+          "id": "R-0418",
+          "hora": "14:29",
+          "local": "Rua Maneco Rosa, 210 • Sousas",
+          "pessoas": 1,
+          "urg": 2,
+          "vuln": [
+            "Mobilidade reduzida"
+          ],
+          "obs": "Usa cadeira de rodas",
+          "origem": "Linha 199",
+          "seed": true
+        }
+      ],
+      "alert_id": "ALR-0413",
+      "authorized": true,
+      "held": false,
+      "show_routes": false,
+      "show_rescue": false,
+      "show_dc_details": false,
+      "rescue_ok": null,
+      "custom_drafts": {}
+    },
+    "anhumas": {
+      "scn": "Normal",
+      "sim_level": 1.14,
+      "sim_rate": 0.0,
+      "sim_fail": false,
+      "sim_receding": false,
+      "audit": [],
+      "queue": [
+        {
+          "id": "R-0412",
+          "hora": "14:21",
+          "local": "Rua Dr. Sampaio Peixoto, 1180 • Cambuí",
+          "pessoas": 3,
+          "urg": 4,
+          "vuln": [
+            "Acamado"
+          ],
+          "obs": "Idoso acamado, água chegando à calçada",
+          "origem": "Linha 199",
+          "seed": true
+        },
+        {
+          "id": "R-0415",
+          "hora": "14:26",
+          "local": "Av. Orosimbo Maia, 64 • Vila Itapura",
+          "pessoas": 2,
+          "urg": 3,
+          "vuln": [
+            "Bebê"
+          ],
+          "obs": "Família com bebê de 4 meses",
+          "origem": "Linha 199",
+          "seed": true
+        },
+        {
+          "id": "R-0418",
+          "hora": "14:29",
+          "local": "Av. José de Souza Campos (Norte-Sul), 210 • Cambuí / Taquaral",
+          "pessoas": 1,
+          "urg": 2,
+          "vuln": [
+            "Mobilidade reduzida"
+          ],
+          "obs": "Usa cadeira de rodas",
+          "origem": "Linha 199",
+          "seed": true
+        }
+      ],
+      "alert_id": null,
+      "authorized": false,
+      "held": false,
+      "show_routes": false,
+      "show_rescue": false,
+      "show_dc_details": false,
+      "rescue_ok": null,
+      "custom_drafts": {}
+    }
+  },
+  "alert_seq": 414,
+  "rescue_seq": 421,
+  "sent_count": 1,
+  "comm_agent": {
+    "user_history": {
+      "citizen_atibaia_geral": {
+        "risk_level": "ATENCAO",
+        "sent_at": "2026-12-04T17:39:00.943218+00:00"
+      }
+    },
+    "audit_log": [
+      {
+        "alert_id": "ALT-ALR-0412-0001",
+        "event_id": "ALR-0412",
+        "user_id": "citizen_quilombo_geral",
+        "risk_level": "ALERTA",
+        "status": "PENDING_HUMAN_REVIEW",
+        "payloads": {
+          "steps": [
+            "Mantenha a calma e desligue a energia elétrica se estiver em área segura.",
+            "Dirija-se para Ginásio Municipal Jardim Esperança (Av. Esperança, 500).",
+            "Siga pela rota recomendada: Rua das Paineiras → Rua Tupinambás (subida) → Av. Esperança."
+          ],
+          "text": "[ALERTA] Jd. Margarida: Nível do Ribeirão Quilombo em 3,62 m (subindo 0,9 cm/min), probabilidade de transbordo de 97% (≈ 1 h 38 min). O que fazer agora: 1. Mantenha a calma e desligue a energia elétrica se estiver em área segura. 2. Dirija-se para Ginásio Municipal Jardim Esperança (Av. Esperança, 500). 3. Siga pela rota recomendada: Rua das Paineiras → Rua Tupinambás (subida) → Av. Esperança.",
+          "audio_ssml": "<speak><prosody rate=\"90%\">[ALERTA] Jd. Margarida: Nível do Ribeirão Quilombo em 3,62 m (subindo 0,9 cm/min), probabilidade de transbordo de 97% (≈ 1 h 38 min). O que fazer agora: Passo 1: Mantenha a calma e desligue a energia elétrica se estiver em área segura. Passo 2: Dirija-se para Ginásio Municipal Jardim Esperança (Av. Esperança, 500). Passo 3: Siga pela rota recomendada: Rua das Paineiras → Rua Tupinambás (subida) → Av. Esperança.</prosody></speak>",
+          "icons": [
+            "ICON_FLOOD_ALERT",
+            "ICON_POWER_OFF",
+            "ICON_SAFE_SHELTER",
+            "ICON_SAFE_ROUTE"
+          ]
+        },
+        "channels": [
+          "push",
+          "whatsapp"
+        ],
+        "reviewer_id": null,
+        "created_at": "2026-12-04T17:31:33.795077+00:00",
+        "audit_hash": "e33d5f11149fc097cfaaa5af78aff612c370bf927152eafdbb07ea30bb49c23a"
+      },
+      {
+        "alert_id": "ALT-ALR-0413-0002",
+        "event_id": "ALR-0413",
+        "user_id": "citizen_atibaia_geral",
+        "risk_level": "ATENCAO",
+        "status": "PENDING_HUMAN_REVIEW",
+        "payloads": {
+          "steps": [
+            "Mantenha a calma e desligue a energia elétrica se estiver em área segura.",
+            "Dirija-se para Ginásio Poliesportivo de Sousas (Rua Monsenhor Dr. Emílio José Salim, 110).",
+            "Siga pela rota recomendada: Rua Maneco Rosa → Av. Antônio Carlos Couto de Barros (subida) → Rua Monsenhor Dr. Emílio José Salim."
+          ],
+          "text": "[ATENCAO] Sousas: Nível do Rio Atibaia em 3,22 m (subindo 0,5 cm/min), probabilidade de transbordo de 27% (Sem transbordo previsto em 6 h). O que fazer agora: 1. Mantenha a calma e desligue a energia elétrica se estiver em área segura. 2. Dirija-se para Ginásio Poliesportivo de Sousas (Rua Monsenhor Dr. Emílio José Salim, 110). 3. Siga pela rota recomendada: Rua Maneco Rosa → Av. Antônio Carlos Couto de Barros (subida) → Rua Monsenhor Dr. Emílio José Salim.",
+          "audio_ssml": "<speak><prosody rate=\"90%\">[ATENCAO] Sousas: Nível do Rio Atibaia em 3,22 m (subindo 0,5 cm/min), probabilidade de transbordo de 27% (Sem transbordo previsto em 6 h). O que fazer agora: Passo 1: Mantenha a calma e desligue a energia elétrica se estiver em área segura. Passo 2: Dirija-se para Ginásio Poliesportivo de Sousas (Rua Monsenhor Dr. Emílio José Salim, 110). Passo 3: Siga pela rota recomendada: Rua Maneco Rosa → Av. Antônio Carlos Couto de Barros (subida) → Rua Monsenhor Dr. Emílio José Salim.</prosody></speak>",
+          "icons": [
+            "ICON_FLOOD_ALERT",
+            "ICON_POWER_OFF",
+            "ICON_SAFE_SHELTER",
+            "ICON_SAFE_ROUTE"
+          ]
+        },
+        "channels": [
+          "push",
+          "whatsapp"
+        ],
+        "reviewer_id": null,
+        "created_at": "2026-12-04T17:31:33.799956+00:00",
+        "audit_hash": "b97e40d06b8e653ad4f5fe95b0af44321fae47675f3a166ac7042b94241616cc"
+      },
+      {
+        "alert_id": "ALT-ALR-0414-0003",
+        "event_id": "ALR-0414",
+        "user_id": "citizen_quilombo_geral",
+        "risk_level": "EMERGENCIA",
+        "status": "PENDING_HUMAN_REVIEW",
+        "payloads": {
+          "steps": [
+            "Mantenha a calma e desligue a energia elétrica se estiver em área segura.",
+            "Dirija-se para Ginásio Municipal Jardim Esperança (Av. Esperança, 500).",
+            "Siga pela rota recomendada: Rua das Paineiras → Rua Tupinambás (subida) → Av. Esperança."
+          ],
+          "text": "[EMERGENCIA] Jd. Margarida: Nível do Ribeirão Quilombo em 4,38 m (subindo 1,8 cm/min), probabilidade de transbordo de 99% (≈ 7 min). O que fazer agora: 1. Mantenha a calma e desligue a energia elétrica se estiver em área segura. 2. Dirija-se para Ginásio Municipal Jardim Esperança (Av. Esperança, 500). 3. Siga pela rota recomendada: Rua das Paineiras → Rua Tupinambás (subida) → Av. Esperança.",
+          "audio_ssml": "<speak><prosody rate=\"90%\">[EMERGENCIA] Jd. Margarida: Nível do Ribeirão Quilombo em 4,38 m (subindo 1,8 cm/min), probabilidade de transbordo de 99% (≈ 7 min). O que fazer agora: Passo 1: Mantenha a calma e desligue a energia elétrica se estiver em área segura. Passo 2: Dirija-se para Ginásio Municipal Jardim Esperança (Av. Esperança, 500). Passo 3: Siga pela rota recomendada: Rua das Paineiras → Rua Tupinambás (subida) → Av. Esperança.</prosody></speak>",
+          "icons": [
+            "ICON_FLOOD_ALERT",
+            "ICON_POWER_OFF",
+            "ICON_SAFE_SHELTER",
+            "ICON_SAFE_ROUTE"
+          ]
+        },
+        "channels": [
+          "push",
+          "whatsapp"
+        ],
+        "reviewer_id": null,
+        "created_at": "2026-12-04T17:38:20.897300+00:00",
+        "audit_hash": "f3eee7f05d1dcafa5126c51769174e5474c93d019d8ece77a1e23ae4dabeb67d"
+      },
+      {
+        "alert_id": "ALT-ALR-0413-0004",
+        "event_id": "ALR-0413",
+        "user_id": "citizen_atibaia_geral",
+        "risk_level": "ATENCAO",
+        "status": "SENT",
+        "payloads": {
+          "steps": [
+            "Mantenha a calma e desligue a energia elétrica se estiver em área segura.",
+            "Dirija-se para Ginásio Poliesportivo de Sousas (Rua Monsenhor Dr. Emílio José Salim, 110).",
+            "Siga pela rota recomendada: Rua Maneco Rosa → Av. Antônio Carlos Couto de Barros (subida) → Rua Monsenhor Dr. Emílio José Salim."
+          ],
+          "text": "[ATENCAO] Sousas: Nível do Rio Atibaia em 3,22 m (subindo 0,5 cm/min), probabilidade de transbordo de 27% (Sem transbordo previsto em 6 h). O que fazer agora: 1. Mantenha a calma e desligue a energia elétrica se estiver em área segura. 2. Dirija-se para Ginásio Poliesportivo de Sousas (Rua Monsenhor Dr. Emílio José Salim, 110). 3. Siga pela rota recomendada: Rua Maneco Rosa → Av. Antônio Carlos Couto de Barros (subida) → Rua Monsenhor Dr. Emílio José Salim.",
+          "audio_ssml": "<speak><prosody rate=\"90%\">[ATENCAO] Sousas: Nível do Rio Atibaia em 3,22 m (subindo 0,5 cm/min), probabilidade de transbordo de 27% (Sem transbordo previsto em 6 h). O que fazer agora: Passo 1: Mantenha a calma e desligue a energia elétrica se estiver em área segura. Passo 2: Dirija-se para Ginásio Poliesportivo de Sousas (Rua Monsenhor Dr. Emílio José Salim, 110). Passo 3: Siga pela rota recomendada: Rua Maneco Rosa → Av. Antônio Carlos Couto de Barros (subida) → Rua Monsenhor Dr. Emílio José Salim.</prosody></speak>",
+          "icons": [
+            "ICON_FLOOD_ALERT",
+            "ICON_POWER_OFF",
+            "ICON_SAFE_SHELTER",
+            "ICON_SAFE_ROUTE"
+          ]
+        },
+        "channels": [
+          "push",
+          "whatsapp"
+        ],
+        "reviewer_id": "OPERADOR_COAH",
+        "created_at": "2026-12-04T17:39:00.943077+00:00",
+        "audit_hash": "43e2caaa3a19204c126305c52dffb493868611aeb6f338a3929f9024a0b574e9"
+      },
+      {
+        "alert_id": "ALT-ALR-0413-0004",
+        "event_id": "ALR-0413",
+        "user_id": "citizen_atibaia_geral",
+        "risk_level": "ATENCAO",
+        "status": "SENT",
+        "payloads": {
+          "steps": [
+            "Mantenha a calma e desligue a energia elétrica se estiver em área segura.",
+            "Dirija-se para Ginásio Poliesportivo de Sousas (Rua Monsenhor Dr. Emílio José Salim, 110).",
+            "Siga pela rota recomendada: Rua Maneco Rosa → Av. Antônio Carlos Couto de Barros (subida) → Rua Monsenhor Dr. Emílio José Salim."
+          ],
+          "text": "[ATENCAO] Sousas: Nível do Rio Atibaia em 3,22 m (subindo 0,5 cm/min), probabilidade de transbordo de 27% (Sem transbordo previsto em 6 h). O que fazer agora: 1. Mantenha a calma e desligue a energia elétrica se estiver em área segura. 2. Dirija-se para Ginásio Poliesportivo de Sousas (Rua Monsenhor Dr. Emílio José Salim, 110). 3. Siga pela rota recomendada: Rua Maneco Rosa → Av. Antônio Carlos Couto de Barros (subida) → Rua Monsenhor Dr. Emílio José Salim.",
+          "audio_ssml": "<speak><prosody rate=\"90%\">[ATENCAO] Sousas: Nível do Rio Atibaia em 3,22 m (subindo 0,5 cm/min), probabilidade de transbordo de 27% (Sem transbordo previsto em 6 h). O que fazer agora: Passo 1: Mantenha a calma e desligue a energia elétrica se estiver em área segura. Passo 2: Dirija-se para Ginásio Poliesportivo de Sousas (Rua Monsenhor Dr. Emílio José Salim, 110). Passo 3: Siga pela rota recomendada: Rua Maneco Rosa → Av. Antônio Carlos Couto de Barros (subida) → Rua Monsenhor Dr. Emílio José Salim.</prosody></speak>",
+          "icons": [
+            "ICON_FLOOD_ALERT",
+            "ICON_POWER_OFF",
+            "ICON_SAFE_SHELTER",
+            "ICON_SAFE_ROUTE"
+          ]
+        },
+        "channels": [
+          "push",
+          "whatsapp"
+        ],
+        "reviewer_id": "OPERADOR_COAH",
+        "created_at": "2026-12-04T17:39:00.943077+00:00",
+        "audit_hash": "43e2caaa3a19204c126305c52dffb493868611aeb6f338a3929f9024a0b574e9"
+      }
+    ],
+    "pending_human_queue": {
+      "ALT-ALR-0412-0001": {
+        "alert_id": "ALT-ALR-0412-0001",
+        "event_id": "ALR-0412",
+        "user_id": "citizen_quilombo_geral",
+        "risk_level": "ALERTA",
+        "status": "PENDING_HUMAN_REVIEW",
+        "payloads": {
+          "steps": [
+            "Mantenha a calma e desligue a energia elétrica se estiver em área segura.",
+            "Dirija-se para Ginásio Municipal Jardim Esperança (Av. Esperança, 500).",
+            "Siga pela rota recomendada: Rua das Paineiras → Rua Tupinambás (subida) → Av. Esperança."
+          ],
+          "text": "[ALERTA] Jd. Margarida: Nível do Ribeirão Quilombo em 3,62 m (subindo 0,9 cm/min), probabilidade de transbordo de 97% (≈ 1 h 38 min). O que fazer agora: 1. Mantenha a calma e desligue a energia elétrica se estiver em área segura. 2. Dirija-se para Ginásio Municipal Jardim Esperança (Av. Esperança, 500). 3. Siga pela rota recomendada: Rua das Paineiras → Rua Tupinambás (subida) → Av. Esperança.",
+          "audio_ssml": "<speak><prosody rate=\"90%\">[ALERTA] Jd. Margarida: Nível do Ribeirão Quilombo em 3,62 m (subindo 0,9 cm/min), probabilidade de transbordo de 97% (≈ 1 h 38 min). O que fazer agora: Passo 1: Mantenha a calma e desligue a energia elétrica se estiver em área segura. Passo 2: Dirija-se para Ginásio Municipal Jardim Esperança (Av. Esperança, 500). Passo 3: Siga pela rota recomendada: Rua das Paineiras → Rua Tupinambás (subida) → Av. Esperança.</prosody></speak>",
+          "icons": [
+            "ICON_FLOOD_ALERT",
+            "ICON_POWER_OFF",
+            "ICON_SAFE_SHELTER",
+            "ICON_SAFE_ROUTE"
+          ]
+        },
+        "channels": [
+          "push",
+          "whatsapp"
+        ],
+        "reviewer_id": null,
+        "created_at": "2026-12-04T17:31:33.795077+00:00",
+        "audit_hash": "e33d5f11149fc097cfaaa5af78aff612c370bf927152eafdbb07ea30bb49c23a"
+      },
+      "ALT-ALR-0413-0002": {
+        "alert_id": "ALT-ALR-0413-0002",
+        "event_id": "ALR-0413",
+        "user_id": "citizen_atibaia_geral",
+        "risk_level": "ATENCAO",
+        "status": "PENDING_HUMAN_REVIEW",
+        "payloads": {
+          "steps": [
+            "Mantenha a calma e desligue a energia elétrica se estiver em área segura.",
+            "Dirija-se para Ginásio Poliesportivo de Sousas (Rua Monsenhor Dr. Emílio José Salim, 110).",
+            "Siga pela rota recomendada: Rua Maneco Rosa → Av. Antônio Carlos Couto de Barros (subida) → Rua Monsenhor Dr. Emílio José Salim."
+          ],
+          "text": "[ATENCAO] Sousas: Nível do Rio Atibaia em 3,22 m (subindo 0,5 cm/min), probabilidade de transbordo de 27% (Sem transbordo previsto em 6 h). O que fazer agora: 1. Mantenha a calma e desligue a energia elétrica se estiver em área segura. 2. Dirija-se para Ginásio Poliesportivo de Sousas (Rua Monsenhor Dr. Emílio José Salim, 110). 3. Siga pela rota recomendada: Rua Maneco Rosa → Av. Antônio Carlos Couto de Barros (subida) → Rua Monsenhor Dr. Emílio José Salim.",
+          "audio_ssml": "<speak><prosody rate=\"90%\">[ATENCAO] Sousas: Nível do Rio Atibaia em 3,22 m (subindo 0,5 cm/min), probabilidade de transbordo de 27% (Sem transbordo previsto em 6 h). O que fazer agora: Passo 1: Mantenha a calma e desligue a energia elétrica se estiver em área segura. Passo 2: Dirija-se para Ginásio Poliesportivo de Sousas (Rua Monsenhor Dr. Emílio José Salim, 110). Passo 3: Siga pela rota recomendada: Rua Maneco Rosa → Av. Antônio Carlos Couto de Barros (subida) → Rua Monsenhor Dr. Emílio José Salim.</prosody></speak>",
+          "icons": [
+            "ICON_FLOOD_ALERT",
+            "ICON_POWER_OFF",
+            "ICON_SAFE_SHELTER",
+            "ICON_SAFE_ROUTE"
+          ]
+        },
+        "channels": [
+          "push",
+          "whatsapp"
+        ],
+        "reviewer_id": null,
+        "created_at": "2026-12-04T17:31:33.799956+00:00",
+        "audit_hash": "b97e40d06b8e653ad4f5fe95b0af44321fae47675f3a166ac7042b94241616cc"
+      },
+      "ALT-ALR-0414-0003": {
+        "alert_id": "ALT-ALR-0414-0003",
+        "event_id": "ALR-0414",
+        "user_id": "citizen_quilombo_geral",
+        "risk_level": "EMERGENCIA",
+        "status": "PENDING_HUMAN_REVIEW",
+        "payloads": {
+          "steps": [
+            "Mantenha a calma e desligue a energia elétrica se estiver em área segura.",
+            "Dirija-se para Ginásio Municipal Jardim Esperança (Av. Esperança, 500).",
+            "Siga pela rota recomendada: Rua das Paineiras → Rua Tupinambás (subida) → Av. Esperança."
+          ],
+          "text": "[EMERGENCIA] Jd. Margarida: Nível do Ribeirão Quilombo em 4,38 m (subindo 1,8 cm/min), probabilidade de transbordo de 99% (≈ 7 min). O que fazer agora: 1. Mantenha a calma e desligue a energia elétrica se estiver em área segura. 2. Dirija-se para Ginásio Municipal Jardim Esperança (Av. Esperança, 500). 3. Siga pela rota recomendada: Rua das Paineiras → Rua Tupinambás (subida) → Av. Esperança.",
+          "audio_ssml": "<speak><prosody rate=\"90%\">[EMERGENCIA] Jd. Margarida: Nível do Ribeirão Quilombo em 4,38 m (subindo 1,8 cm/min), probabilidade de transbordo de 99% (≈ 7 min). O que fazer agora: Passo 1: Mantenha a calma e desligue a energia elétrica se estiver em área segura. Passo 2: Dirija-se para Ginásio Municipal Jardim Esperança (Av. Esperança, 500). Passo 3: Siga pela rota recomendada: Rua das Paineiras → Rua Tupinambás (subida) → Av. Esperança.</prosody></speak>",
+          "icons": [
+            "ICON_FLOOD_ALERT",
+            "ICON_POWER_OFF",
+            "ICON_SAFE_SHELTER",
+            "ICON_SAFE_ROUTE"
+          ]
+        },
+        "channels": [
+          "push",
+          "whatsapp"
+        ],
+        "reviewer_id": null,
+        "created_at": "2026-12-04T17:38:20.897300+00:00",
+        "audit_hash": "f3eee7f05d1dcafa5126c51769174e5474c93d019d8ece77a1e23ae4dabeb67d"
+      }
+    }
+  }
+}
