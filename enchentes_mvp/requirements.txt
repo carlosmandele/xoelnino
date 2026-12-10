@@ -55,7 +55,7 @@ regex==2026.12.6
 requests==2.34.2
 rich==15.0.0
 rpds-py==2026.9.1
-scikit-learn==1.10.0
+scikit-learn==1.6.1
 sentencepiece==0.2.3
 setuptools==84.2.1
 six==1.17.0
